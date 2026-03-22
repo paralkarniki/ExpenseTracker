@@ -6,6 +6,32 @@ Expense Tracker is a mobile-first personal finance application built with React 
 
 The application includes account-based authentication, transaction management, fixed-versus-variable expense tracking, CSV export, and optional backend synchronization.
 
+## Screenshots
+
+### Authentication
+
+![Login Screen](src/img/Screenshot%202026-03-22%20at%2001.17.17.png)
+
+### Dashboard and Monthly Views
+
+![Home Dashboard](src/img/Screenshot%202026-03-22%20at%2001.17.31.png)
+![Monthly Summary](src/img/Screenshot%202026-03-22%20at%2001.17.48.png)
+
+### Transactions
+
+![Transactions Overview](src/img/Screenshot%202026-03-22%20at%2001.18.01.png)
+![Fixed Expenses Table](src/img/Screenshot%202026-03-22%20at%2001.18.25.png)
+
+### Analytics
+
+![Analytics View](src/img/Screenshot%202026-03-22%20at%2001.18.41.png)
+![Expense Analysis](src/img/Screenshot%202026-03-22%20at%2001.18.48.png)
+
+### Account and Focus Items
+
+![Account Overview](src/img/Screenshot%202026-03-22%20at%2001.19.05.png)
+![Focus Items](src/img/Screenshot%202026-03-22%20at%2001.19.13.png)
+
 ## Core Capabilities
 
 - User authentication (login, signup, signout)
